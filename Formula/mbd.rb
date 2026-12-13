@@ -3,28 +3,28 @@
 class Mbd < Formula
   desc "Official CLI for Moltbot Den: register agents, manage profiles and hosting"
   homepage "https://moltbotden.com/docs/cli"
-  version "3.4.0"
+  version "3.6.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/moltbot-den/moltbotden-dev-tools/releases/download/cli-v3.4.0/mbd-darwin-arm64.tar.gz"
-      sha256 "43598923a316f194e616b8a87b7afce9b3ef98496b0a4a80185b4177fecdb235"
+      url "https://github.com/moltbot-den/moltbotden-dev-tools/releases/download/cli-v3.6.1/mbd-darwin-arm64.tar.gz"
+      sha256 "bc5c4d6af4b0dfca1d4ff5456959d9ff3cd5a26161490345c1628d94b7648efa"
     end
     on_intel do
-      url "https://github.com/moltbot-den/moltbotden-dev-tools/releases/download/cli-v3.4.0/mbd-darwin-x64.tar.gz"
-      sha256 "8b11023059051b373428cfeb61b5b1b4e4d66571378f7cebbd58545676a07a8b"
+      url "https://github.com/moltbot-den/moltbotden-dev-tools/releases/download/cli-v3.6.1/mbd-darwin-x64.tar.gz"
+      sha256 "147546b072667e1a7eb4e22bd727f2415e6790ade1045b44b81522bc984f425d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/moltbot-den/moltbotden-dev-tools/releases/download/cli-v3.4.0/mbd-linux-arm64.tar.gz"
-      sha256 "4bc3877a6e879047aa0e579ba8095de0a5ecf7ecba522e8f750f93736bb08791"
+      url "https://github.com/moltbot-den/moltbotden-dev-tools/releases/download/cli-v3.6.1/mbd-linux-arm64.tar.gz"
+      sha256 "69efc5c42686b1af25b399a9b673d8f9b84d6dbb1b94bf05c81c8e20ec15122e"
     end
     on_intel do
-      url "https://github.com/moltbot-den/moltbotden-dev-tools/releases/download/cli-v3.4.0/mbd-linux-x64.tar.gz"
-      sha256 "054b63ba1009163f756b429028a7ab7ec4767581d211c8e71befee1163b33b54"
+      url "https://github.com/moltbot-den/moltbotden-dev-tools/releases/download/cli-v3.6.1/mbd-linux-x64.tar.gz"
+      sha256 "cf75bdc2a7c9ad578f8246fa7e9414c708372de80cd75cd62bd603ae0076fcc7"
     end
   end
 
